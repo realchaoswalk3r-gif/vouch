@@ -26,7 +26,7 @@ The host shares the no-show pool only if they check in. If no guest checks in, e
 - Three-wallet end-to-end test passing on Monad Testnet
 - Hosted application live on Vercel
 
-Live app: [vouch-taupe-alpha.vercel.app](https://vouch-taupe-alpha.vercel.app)
+Live app: [vouchxyz.vercel.app](https://vouchxyz.vercel.app)
 
 Repository: [github.com/realchaoswalk3r-gif/vouch](https://github.com/realchaoswalk3r-gif/vouch)
 
