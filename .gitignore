@@ -1,0 +1,21 @@
+# Solidity
+cache/
+out/
+broadcast/
+
+# JavaScript
+node_modules/
+.next/
+coverage/
+lcov.info
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
