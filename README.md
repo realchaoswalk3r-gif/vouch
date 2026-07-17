@@ -24,7 +24,11 @@ The host shares the no-show pool only if they check in. If no guest checks in, e
 - Final contract deployed and source-verified on Monad Testnet
 - Final pre-publication internal audit rerun passing
 - Three-wallet end-to-end test passing on Monad Testnet
-- Hosted application pending
+- Hosted application live on Vercel
+
+Live app: [vouch-taupe-alpha.vercel.app](https://vouch-taupe-alpha.vercel.app)
+
+Repository: [github.com/realchaoswalk3r-gif/vouch](https://github.com/realchaoswalk3r-gif/vouch)
 
 Final contract: [`0x0a47A1bC5e85f60Bd4accAd16BaA8c001de73AB7`](https://testnet.monadvision.com/address/0x0a47A1bC5e85f60Bd4accAd16BaA8c001de73AB7)
 
@@ -126,5 +130,6 @@ script/                 Monad deployment script
 - [x] Deploy and verify the final contract on Monad Testnet
 - [x] Repeat the automated audit before publishing the repository
 - [x] Test V2 with at least three independent wallets
-- [ ] Deploy the frontend
-- [ ] Add public app, repository, contract, and demo links
+- [x] Deploy the frontend
+- [x] Add public app, repository, and contract links
+- [ ] Add the final hackathon demo link
